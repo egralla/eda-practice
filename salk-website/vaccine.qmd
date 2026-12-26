@@ -1,0 +1,95 @@
+---
+title: "The vaccine"
+description: "How a killed virus ended the polio epidemics"
+---
+
+## The idea: a killed virus
+
+Many virologists believed that only a weakened, living virus could give lasting protection. Salk thought a dead one could do it, provided its outer structure stayed intact enough for the immune system to recognize.
+
+1. **Grow** all three types of poliovirus in cultures of monkey kidney cells.
+2. **Inactivate** the virus with formaldehyde so that it can no longer infect.
+3. **Test** each batch for any surviving live virus.
+4. **Inject** the vaccine, prompting antibodies that block the virus before it reaches the nervous system.
+
+## A team effort
+
+The Pittsburgh group included Julius Youngner, Byron Bennett, L. James Lewis, Elsie Ward and Lorraine Friedman. They also built on work by John Enders, Thomas Weller and Frederick Robbins, whose method of growing poliovirus in tissue culture won the 1954 Nobel Prize.
+
+Credit became a sore point. Youngner still spoke decades later of feeling slighted by Salk.
+
+## First human tests
+
+On July 2, 1952, Salk injected 43 children at the D.T. Watson Home near Pittsburgh. Tests followed at the Polk State School, an institution for people with intellectual disabilities. In 1953 he vaccinated his own children.
+
+::: {.callout-note}
+## Through today's eyes
+Testing on children living in institutions was common at the time. Modern research ethics would subject it to far stricter protections.
+:::
+
+## The 1954 field trial
+
+The National Foundation for Infantile Paralysis, known for its March of Dimes, sponsored one of the largest medical trials ever held. More than 1.8 million schoolchildren, the "Polio Pioneers," took part.
+
+The trial combined two designs. In some areas children randomly received vaccine or placebo, and neither families nor doctors knew which. In others, vaccinated children were compared with classmates who were only observed.
+
+On April 12, 1955, Thomas Francis announced the results in Ann Arbor. In the placebo-controlled areas the vaccine was 80 to 90 percent effective against paralytic polio.
+
+## What happened to polio
+
+```{r}
+#| label: fig-cases
+#| fig-cap: "Reported polio cases in the United States, 1950–1962. Paralytic cases were not reported separately until 1951, so counting practices vary across the period. Source: Our World in Data."
+#| fig-alt: "Bar chart of US polio cases by year. Cases peak at 57,879 in 1952, stand at 28,985 in 1955 when the vaccine is licensed, and fall to 910 in 1962, with a small rise in 1958 and 1959."
+#| fig-width: 8
+#| fig-height: 4.6
+library(ggplot2)
+
+polio <- read.csv("data/us-polio-cases.csv")
+labelled <- subset(polio, year %in% c(1952, 1959, 1962))
+
+ggplot(polio, aes(x = year, y = cases)) +
+  geom_col(fill = "#b81f3d", width = 0.75) +
+  geom_vline(xintercept = 1954.5, linetype = "dashed", color = "#12355b") +
+  annotate("text", x = 1954.65, y = 55000, label = "Vaccine licensed,\nApril 1955",
+           hjust = 0, color = "#12355b", size = 4.2, lineheight = 1) +
+  geom_text(data = labelled, aes(label = format(cases, big.mark = ",", trim = TRUE)),
+            vjust = -0.5, color = "#14202e", size = 4) +
+  scale_x_continuous(breaks = seq(1950, 1962, 2)) +
+  scale_y_continuous(labels = function(x) format(x, big.mark = ",", trim = TRUE),
+                     limits = c(0, 63000), expand = c(0, 0)) +
+  labs(x = NULL, y = "Reported cases") +
+  theme_minimal(base_size = 14) +
+  theme(panel.grid.major.x = element_blank(), panel.grid.minor = element_blank())
+```
+
+Polio cases swing from year to year, so the drop after 1955 is not all the vaccine's doing. The sustained collapse is what stands out.
+
+## The Cutter incident
+
+Within weeks of the announcement, some lots made by Cutter Laboratories were found to contain live virus. Cutter withdrew its vaccine on April 27, 1955. About 40,000 people developed mild polio, around 200 were paralyzed and 10 died. Estimates of the milder cases vary widely between sources.
+
+The disaster led to much stricter federal oversight of vaccine production.
+
+## "Could you patent the sun?"
+
+::: pull
+"Well, the people, I would say. There is no patent. Could you patent the sun?"
+
+Salk, asked by Edward R. Murrow who owned the vaccine patent, April 12, 1955
+:::
+
+The remark became a symbol of science as a public good. The background is less tidy: lawyers had already looked into a patent and judged the vaccine probably not novel enough to qualify.
+
+## Salk and Sabin
+
+Albert Sabin developed a rival vaccine from weakened live virus, given by mouth. It was approved in the United States in 1961 and soon displaced Salk's in much of the world.
+
+| | Salk vaccine | Sabin vaccine |
+|---|---|---|
+| Virus | Killed | Live, weakened |
+| Given by | Injection | Mouth |
+| Main strength | Cannot cause polio when properly made | Cheap, easy to give, limits spread in the gut |
+| Main drawback | Needs trained staff and needles | In rare cases can cause polio |
+
+In 1999 a federal advisory panel recommended that the United States return to the killed-virus type.

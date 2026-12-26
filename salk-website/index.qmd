@@ -1,0 +1,52 @@
+---
+pagetitle: "Jonas Salk"
+description: "The life and work of Jonas Salk, who developed the first widely used polio vaccine."
+page-layout: custom
+toc: false
+page-navigation: false
+---
+
+```{=html}
+<section class="hero"><div class="hero-in"><div class="hero-text">
+<h1>Jonas Salk and the vaccine that turned back polio</h1>
+<p>In 1952 the United States recorded its worst polio year. Three years later a vaccine from Salk's Pittsburgh laboratory was declared safe and effective, and within a decade the epidemics were ending.</p>
+<a class="button" href="vaccine.html">How the vaccine was made</a>
+</div>
+```
+
+{{< include images/_vials.html >}}
+
+```{=html}
+</div></section>
+```
+
+::: {.band .blue}
+::: figures
+<div>**57,879** polio cases reported in the US in 1952, the peak year</div>
+
+<div>**1.8 million** schoolchildren took part in the 1954 field trial</div>
+
+<div>**910** cases reported in 1962, a fall of 98 percent from the peak</div>
+:::
+:::
+
+::: band
+## Explore his story
+
+::: pages
+<div>
+### [Life](life.qmd)
+A New York childhood, a pull toward the laboratory, and the mentor who shaped his science.
+</div>
+
+<div>
+### [The vaccine](vaccine.qmd)
+The killed-virus idea, the great field trial, the Cutter tragedy and the rivalry with Sabin.
+</div>
+
+<div>
+### [The institute](institute.qmd)
+Salk and Louis Kahn's laboratory above the Pacific, and his later work on HIV.
+</div>
+:::
+:::

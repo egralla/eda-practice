@@ -1,0 +1,27 @@
+---
+title: "Sources"
+toc: false
+---
+
+## Biography
+
+- [About Jonas Salk](https://www.salk.edu/about/jonas-salk/) and [History of Salk](https://www.salk.edu/about/history-of-salk/), Salk Institute
+- [Jonas Salk](https://www.sciencehistory.org/education/scientific-biographies/jonas-salk/), Science History Institute
+- [Jonas Salk, M.D.](https://achievement.org/achiever/jonas-salk-m-d/), Academy of Achievement
+- [Jonas Salk](https://en.wikipedia.org/wiki/Jonas_Salk) and [Julius Youngner](https://en.wikipedia.org/wiki/Julius_Youngner), Wikipedia
+
+## The vaccine and field trial
+
+- [It Works](https://time.com/archive/6798839/medicine-it-works), *Time*, 1955
+- [Polio vaccine trials begin](https://www.history.com/this-day-in-history/april-26/polio-vaccine-trials-begin), History.com
+- [Cutter Laboratories](https://en.wikipedia.org/wiki/Cutter_Laboratories), Wikipedia
+- [*The Cutter Incident* by Paul Offit](https://publishersweekly.com/9780300108644), review in *Publishers Weekly*
+- [Vaccine patents and public health](https://historyofvaccines.org/blog/vaccine-patents-and-public-health/), History of Vaccines
+
+## Data
+
+- [Reported polio cases and deaths in the United States](https://ourworldindata.org/grapher/reported-paralytic-polio-cases-and-deaths-in-the-united-states-since-1910), Our World in Data
+
+## Illustration
+
+The vaccine vials on the home page are an original drawing made for this site.

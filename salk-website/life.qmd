@@ -1,0 +1,38 @@
+---
+title: "Life"
+description: "From New York City to La Jolla"
+---
+
+## A New York childhood
+
+Jonas Salk was born in New York City on October 28, 1914, the eldest of three brothers. His father, Daniel, was born in New Jersey to Jewish immigrants. His mother, Dora, was born in Minsk and came to the United States at 12. Neither parent had much formal schooling.
+
+Salk entered the City College of New York at 15 and graduated in 1934 with a degree in chemistry.
+
+## Choosing research
+
+He enrolled at New York University's School of Medicine at 19 and received his MD in 1939. What drew him was the laboratory more than the clinic. In 1941 he took a two-month elective with the virologist Thomas Francis Jr., who became the most important mentor of his career.
+
+After an internship at Mount Sinai Hospital, Salk followed Francis to the University of Michigan in 1942. There they worked on an influenza vaccine for the US Army. It used virus that had been killed yet could still provoke immunity, the principle Salk would later apply to polio.
+
+## Pittsburgh
+
+In 1947 Salk moved to the University of Pittsburgh School of Medicine to run his own laboratory. The [polio vaccine](vaccine.qmd) was developed there, and made him one of the most famous scientists in the world.
+
+## Family
+
+Salk married Donna Lindsay in 1939. They had three sons, Peter, Darrell and Jonathan, and divorced in 1968. In 1970 he married the painter Françoise Gilot.
+
+## Recognition
+
+| Year | Honor |
+|------|-------|
+| 1956 | Albert Lasker Award |
+| 1975 | Congressional Gold Medal |
+| 1977 | Presidential Medal of Freedom |
+
+He never received a Nobel Prize.
+
+## Last years
+
+Salk spent his final years searching for a vaccine against HIV. He died of heart failure in La Jolla, California, on June 23, 1995, aged 80.

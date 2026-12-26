@@ -1,0 +1,52 @@
+---
+title: "Timeline"
+description: "Eighty years, from New York to La Jolla"
+toc: false
+---
+
+::: timeline
+1914
+: Born in New York City on October 28.
+
+1934
+: Graduates from the City College of New York.
+
+1939
+: Receives his MD from New York University and marries Donna Lindsay.
+
+1942
+: Joins Thomas Francis Jr. at the University of Michigan to work on influenza vaccine.
+
+1947
+: Moves to the University of Pittsburgh.
+
+1948
+: Begins a project to establish how many types of poliovirus exist.
+
+1952
+: Tests his vaccine on children for the first time, during the worst US polio year on record.
+
+1954
+: The national field trial begins on April 26.
+
+1955
+: The vaccine is declared safe and effective on April 12. The Cutter incident follows within weeks.
+
+1960
+: San Diego gives land for a research institute.
+
+1961
+: Sabin's oral vaccine is approved in the United States.
+
+1963
+: The Salk Institute opens in La Jolla.
+
+1970
+: Marries the painter Françoise Gilot.
+
+1977
+: Awarded the Presidential Medal of Freedom.
+
+1995
+: Dies in La Jolla on June 23, aged 80.
+:::
